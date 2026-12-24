@@ -33,8 +33,7 @@ type or price. Creating a Ticket directly would not
 define whether it is Regular, Premium or Recliner.
 Subclasses provide the specific type and price.
 
-### Q5. Why is SeatAlreadyBookedException checked
-but InvalidSeatException unchecked?
+### Q5. Why is SeatAlreadyBookedException checked but InvalidSeatException unchecked?
 
 SeatAlreadyBookedException is checked because a seat
 being occupied is an expected booking failure that
@@ -48,8 +47,7 @@ I would keep both as they are for this application.
 In a user-facing application, invalid seat input
 could also be treated as a recoverable error.
 
-### Q6. What happens if the regular ticket price
-increases to Rs 180?
+### Q6. What happens if the regular ticket price increases to Rs 180?
 
 Only the RegularTicket class needs to be changed.
 
